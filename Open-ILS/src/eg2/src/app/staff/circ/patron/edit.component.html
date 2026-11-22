@@ -781,8 +781,8 @@ Used when a field requires no additional toggles. -->
               domId="asc-{{stat.cat.id()}}-input"
               name="asc-{{stat.cat.id()}}-input"
               [entries]="stat.entries"
-              [required]="stat.cat.required() === 1"
-              [allowFreeText]="stat.cat.allow_freetext() === 1"
+              [mandatory]="stat.cat.required() === '1'"
+              [allowFreeText]="stat.cat.allow_freetext() === '1'"
               [(ngModel)]="userStatCats[stat.cat.id()]"
               (onChange)="userStatCatChange(stat.cat, $event)">
             </eg-combobox>
