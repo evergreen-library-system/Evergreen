@@ -3,6 +3,46 @@
 :numbered:
 :toclevels: 3
 
+== Evergreen 3.17.8 ==
+
+This release contains bug fixes and documentation fixes improving on Evergreen 3.17.7.
+
+
+=== Administration ===
+
+* Array type library settings now save as valid JSON arrays (https://bugs.launchpad.net/evergreen/+bug/2174492[Bug 2174492])
+* Fixes a potential double-free bug that could cause an open-ils.auth_internal drone to crash after upgrading a potential authtoken. (https://bugs.launchpad.net/evergreen/+bug/2175399[Bug 2175399])
+
+=== Cataloging ===
+
+* View and manage item notes from item status and record item table. (https://bugs.launchpad.net/evergreen/+bug/1730239[Bug 1730239])
+
+
+=== Circulation ===
+
+* Fixes an issue where survey responses were not being retrieved. (https://bugs.launchpad.net/evergreen/+bug/2145776[Bug 2145776])
+* Allow free-text and required statistical categories in the Angular patron editor. (https://bugs.launchpad.net/evergreen/+bug/2175439[Bug 2175439])
+
+
+=== Acknowledgements ===
+
+We would like to thank the following individuals who contributed code, testing, documentation, and patches to the 3.17.8 point release of Evergreen:
+
+* Andrea Buntz Neiman
+* Andrew Tonn
+* Blake Graham-Henderson
+* Chris Sharp
+* Dan Briem
+* Ian Skelskey
+* Jane Sandberg
+* Jason Stephenson
+* Martha Driscoll
+* Michele Morgan
+* Mike Rylander
+* Terran McCanna
+
+
+
 == Evergreen 3.17.7 ==
 
 This release contains bug fixes and documentation fixes improving on Evergreen 3.17.6.
