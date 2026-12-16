@@ -991,6 +991,7 @@ Editor šablon jednotek</translation>
   <translation id="1483279394152487973">Potvrdit odpojení</translation>
   <translation id="7192703482932328770">Změnit typ</translation>
   <translation id="4658982717700339898">Odpojit</translation>
+  <translation id="3112017872024638015">Správa exemplářů</translation>
   <translation id="9039478103729243085">Zobrazit signatury</translation>
   <translation id="9058249305563463446">Zobrazit prázdné signatury</translation>
   <translation id="5799999425339047694">Zobrazit prázdné knihovny</translation>
@@ -2668,6 +2669,24 @@ není aktivní, proto ho není možné využít k  výpůjčkám.</translation>
   <translation id="6953873508144042653">Hlavní navigace</translation>
   <translation id="5601767170726257720">Smazat vybrané řádky</translation>
   <translation id="674521064444835863">Opravdu chcete smazat vybrané řádky? Tím smažete také všechna data, která jsou na smazaných řádcích závislá.</translation>
+  <translation id="62592076693431987">Název edice:</translation>
+  <translation id="5149847865973658171">Účinkující:</translation>
+  <translation id="1072657834185712664">Vydavatel:</translation>
+  <translation id="6064567896081459566">Kredit produkce:</translation>
+  <translation id="85556285616764623">Typ zdroje:</translation>
+  <translation id="634194911771016925">Fyzický popis:</translation>
+  <translation id="224925897782274053">ISBN:</translation>
+  <translation id="4429192839786624008">ISSN:</translation>
+  <translation id="7885701140111071783">UPC:</translation>
+  <translation id="1685738419422973938">Souhrn:</translation>
+  <translation id="6473100587845165815">Všeobecná poznámka:</translation>
+  <translation id="5063720558120527936">Bibliografie:</translation>
+  <translation id="7444098429938375464">Obsah:</translation>
+  <translation id="1236187681459624865">Kvalifikační práce:</translation>
+  <translation id="266687138962045170">Počet rezervací a jednotek:</translation>
+  <translation id="2861550198909909571">Předmět:</translation>
+  <translation id="7257605315830754469">Žánr:</translation>
+  <translation id="3137824735415232669">Formáty a vydání:</translation>
   <translation id="5141435025418143742">Zobrazit všechny formát a vydání</translation>
   <translation id="882539848517566512">Domovská knihovna čtenáře</translation>
   <translation id="8890553633144307762" desc="Browse navigation">Zpět</translation>
@@ -3223,6 +3242,7 @@ není aktivní, proto ho není možné využít k  výpůjčkám.</translation>
   <translation id="3826011931474837834">Další možnosti:</translation>
   <translation id="2684075216481601833">Vytvořit novou šablonu</translation>
   <translation id="5822080925430638865">Přidat existující šablonu k distribuci.</translation>
+  <translation id="1678881050828049099">Jednotky vhodné k přijetí</translation>
   <translation id="9161207978355818535">Číslo řádku</translation>
   <translation id="2335585469298834390">Číslování</translation>
   <translation id="8167855211730748375">Prefix signatury</translation>
@@ -4804,6 +4824,23 @@ selhalo</translation>
   <translation id="3678077679710169953"> Zadat rezervaci pro čtenáře s čárovým kódem: </translation>
   <translation id="9184192416023926878"> Zadat rezervaci pro tento služební účet: </translation>
   <translation id="5288380684842114216"> Zadat rezervaci pro tuto rezervační skupinu: </translation>
+  <translation id="1874530222246375418">Zadání rezervace <ph name="START_BLOCK_IF"/>
+METAZÁZNAMU
+<ph name="CLOSE_BLOCK_IF"/><ph name="START_BLOCK_IF_1"/>
+TITULU
+<ph name="CLOSE_BLOCK_IF"/><ph name="START_BLOCK_IF_2"/>
+SIGNATURY
+<ph name="CLOSE_BLOCK_IF"/><ph name="START_BLOCK_IF_3"/>
+VYNUCENÉ JEDNOTKY
+<ph name="CLOSE_BLOCK_IF"/><ph name="START_BLOCK_IF_4"/>
+JEDNOTKY
+<ph name="CLOSE_BLOCK_IF"/><ph name="START_BLOCK_IF_5"/>
+ZNOVUVYVOLÁNÍ
+<ph name="CLOSE_BLOCK_IF"/><ph name="START_BLOCK_IF_6"/>
+ČÍSLA
+<ph name="CLOSE_BLOCK_IF"/><ph name="START_BLOCK_IF_7"/>
+ČÁSTI
+<ph name="CLOSE_BLOCK_IF"/> na záznam(y) </translation>
   <translation id="7240583957929871751"> Přepsat vše </translation>
   <translation id="1839441998579033745">(<ph name="INTERPOLATION"/> dostupné)</translation>
   <translation id="2956538417987416613"><ph name="INTERPOLATION"/> ze <ph name="INTERPOLATION_1"/> zadaných rezervací</translation>
@@ -4850,7 +4887,15 @@ selhalo</translation>
   <translation id="2543884051358315549" desc="Bucket owner @ home library"><ph name="INTERPOLATION"/> @ <ph name="INTERPOLATION_1"/></translation>
   <translation id="270722029860633445" desc="Bucket count"><ph name="INTERPOLATION"/> záznamy</translation>
   <translation id="2346512912917623853"> Přidat <ph name="INTERPOLATION"/> </translation>
+  <translation id="8383906755771563340">Edice: <ph name="START_TAG_EG_BIB_DISPLAY_FIELD"/><ph name="CLOSE_TAG_EG_BIB_DISPLAY_FIELD"/></translation>
   <translation id="5439760325449305001">Signatura: <ph name="INTERPOLATION"/> <ph name="INTERPOLATION_1"/> <ph name="INTERPOLATION_2"/> </translation>
+  <translation id="4860882206345262144">Fyz. popis: <ph name="START_TAG_EG_BIB_DISPLAY_FIELD"/><ph name="CLOSE_TAG_EG_BIB_DISPLAY_FIELD"/></translation>
+  <translation id="9006316531140998735">Vydání: <ph name="START_TAG_EG_BIB_DISPLAY_FIELD"/><ph name="CLOSE_TAG_EG_BIB_DISPLAY_FIELD"/></translation>
+  <translation id="8056325853190769036">Vydavatel: <ph name="START_TAG_EG_BIB_DISPLAY_FIELD"/><ph name="CLOSE_TAG_EG_BIB_DISPLAY_FIELD"/></translation>
+  <translation id="4892000095588243200">Datum vydání: <ph name="START_TAG_EG_BIB_DISPLAY_FIELD"/><ph name="CLOSE_TAG_EG_BIB_DISPLAY_FIELD"/></translation>
+  <translation id="5761709153307760824">ISBN: <ph name="START_TAG_EG_BIB_DISPLAY_FIELD"/><ph name="CLOSE_TAG_EG_BIB_DISPLAY_FIELD"/></translation>
+  <translation id="6888681551594758346">UPC: <ph name="START_TAG_EG_BIB_DISPLAY_FIELD"/><ph name="CLOSE_TAG_EG_BIB_DISPLAY_FIELD"/></translation>
+  <translation id="5196306388684551864">ISSN: <ph name="START_TAG_EG_BIB_DISPLAY_FIELD"/><ph name="CLOSE_TAG_EG_BIB_DISPLAY_FIELD"/></translation>
   <translation id="5223918018502986919">Připojené kurzy: <ph name="START_BLOCK_FOR"/><ph name="START_TAG_SPAN"/><ph name="START_LINK"/> <ph name="INTERPOLATION"/> (<ph name="INTERPOLATION_1"/>) <ph name="CLOSE_LINK"/><ph name="INTERPOLATION_2"/> <ph name="CLOSE_TAG_SPAN"/><ph name="CLOSE_BLOCK_FOR"/></translation>
   <translation id="7416143559289624244"> Editoval(a) <ph name="INTERPOLATION"/> <ph name="START_BLOCK_IF"/><ph name="START_LINK"/> <ph name="INTERPOLATION_1"/> <ph name="CLOSE_LINK"/><ph name="CLOSE_BLOCK_IF"/><ph name="START_BLOCK_IF_1"/><ph name="START_TAG_SPAN"/> ... <ph name="CLOSE_TAG_SPAN"/><ph name="CLOSE_BLOCK_IF"/></translation>
   <translation id="5815419317434294192">
@@ -5278,7 +5323,9 @@ pro tyto poplatky k položce? <ph name="INTERPOLATION_1"/></translation>
     <ph name="INTERPOLATION_1"/>?</translation>
   <translation id="6837707573908270813"> Refund excess payment on <ph name="START_TAG_STRONG"/><ph name="INTERPOLATION"/><ph name="CLOSE_TAG_STRONG"/> selected transaction(s), totaling <ph name="START_TAG_STRONG"/><ph name="INTERPOLATION_1"/><ph name="CLOSE_TAG_STRONG"/>? </translation>
   <translation id="3930478851003974990">Before you continue:</translation>
+  <translation id="1771709225888427717"> The amount is placed in the Payment Pending column as a negative value. You must still select <ph name="START_TAG_STRONG"/>Apply Payment<ph name="CLOSE_TAG_STRONG"/>. </translation>
   <translation id="1629475996011849342">Certain types of payments may not be refunded.</translation>
+  <translation id="7383394824873070797"> The refund may be applied to checked transactions that follow the refunded transaction. </translation>
   <translation id="7725193886339040773">Bill Patron</translation>
   <translation id="333548684915529699">Select All Bills</translation>
   <translation id="6054111090487739625">Save &amp; Open </translation>
