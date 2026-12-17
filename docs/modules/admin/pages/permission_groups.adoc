@@ -5,7 +5,7 @@ A permission group is a set of permissions that is assigned to each user's accou
 
 The permission group assigned to a user determines what specific functions they can perform in the public catalog and in the staff client. For example, patrons have a small set of permissions that allow them to log in to the public catalog, place holds, and update their account preferences. Staff permission groups are generally more extensive and complex, as they determine each specific function staff can perform their work in the staff client. 
 
-Every user must be assigned at least one main permission group, or profile, in their account. Users can have multiple, or secondary, permission groups assigned to their account. The process of assigning a secondary permission group is covered in xref:admin_initial_setup/describing_your_people.html#secondaryperms[Secondary Permission Groups].
+Every user must be assigned at least one main permission group, or profile, in their account. Users can have multiple, or secondary, permission groups assigned to their account. The process of assigning a secondary permission group is covered in xref:admin_initial_setup:describing_your_people.adoc#_assigning_secondary_permission_groups[Secondary Permission Groups].
 
 Permission groups can be managed in the staff client under *Administration* > *Server Administration* > *Permission Groups*.
 
@@ -38,7 +38,7 @@ To add a permission group:
 
 . In the tree on the left of the screen, select the name of the parent group to bring up its *Group Details*. In this case, we will add a subgroup under the Staff permission group.
 +
-image::oermission_groups/permission_groups_staff.png[Select permission group]
+image::permission_groups/permission_groups_staff.png[Select permission group]
 +
 . Click *Add Child*.
 +
