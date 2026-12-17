@@ -69,13 +69,13 @@ that can be used to create new action triggers.
 | *Field*                         | *Description*
 | Owning Library                 | The shortname of the library for which the action / trigger / hook is defined.
 | Name                           | The name of the trigger event, that links to a trigger event environment containing a set of fields that will be returned to the xref:#_validators[Validators] and/or xref:#_reactors[Reactors] for processing.
-| xref:#hooks[Hook]                           | The name of the trigger for the trigger event. The underlying `action_trigger.hook` table defines the Fieldmapper class in the core_type column off of which the rest of the field definitions "hang".
+| xref:#_hooks[Hook]                           | The name of the trigger for the trigger event. The underlying `action_trigger.hook` table defines the Fieldmapper class in the core_type column off of which the rest of the field definitions "hang".
 | Enabled                        | Sets the given trigger as enabled or disabled. This must be set to enabled for the Action trigger to run.
 | Processing Delay               | Defines how long after a given trigger / hook event has occurred before the associated action ("Reactor") will be taken.
 | Processing Delay Context Field | Defines the field associated with the event on which the processing delay is calculated.
 | Processing Group Context Field | Used to batch actions based on its associated group.
 | Reactor                        | Links the action trigger to the Reactor.
-| xref:#_validator[Validator]                      | The subroutines receive the trigger environment as an argument and return either _1_ if the validator is _true_ or _0_ if the validator returns _false_.
+| xref:#_validators[Validator]                      | The subroutines receive the trigger environment as an argument and return either _1_ if the validator is _true_ or _0_ if the validator returns _false_.
 | Event Repeatability Delay      | Allows events to be repeated after this delay interval.
 | Failure Cleanup                | After an event is reacted to and if there is a failure a cleanup module can be run to clean up after the event.
 | Granularity                    | Used to group events by how often they should be run.
