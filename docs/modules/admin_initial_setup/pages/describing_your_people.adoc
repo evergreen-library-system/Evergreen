@@ -59,7 +59,7 @@ To assign or update a permission group:
 . Open the account and click the *Edit* tab.
 . Click the *Profile Group* dropdown and select the group name from the menu. (Note that groups that were marked to not have users will be greyed out in the menu.)
 +
-image::describing_your_people/main permission group.png[Main (Profile) Permission Group dropdown menu with list of permission groups] 
+image::local_admin:permission_tree_display_entries/perm_tree_display_profile_dropdown.png[Main (Profile) Permission Group dropdown menu with list of permission groups]
 +
 . Click *Save* at the top of the account edit screen.
 
@@ -115,13 +115,13 @@ The User Permission Editor displays the full list of permissions available in Ev
 
 To access the User Permission Editor:
 
-. Go to *Administration > *User Permission Editor* and enter the staff account barcode.
+. Go to *Administration* > *User Permission Editor* and enter the staff account barcode.
 +
 OR
 +
 Retrieve the staff account first through the patron search, then go to *Other* > *User Permission Editor*.
 +
-image::permissions/permissions_1.png[Click User Permission Editor in the Patron's Other menu]
+image::describing_your_people/permissions_1.png[Click User Permission Editor in the Patron's Other menu]
 +
 . The User Permission Editor will load (this may take a few seconds). Greyed-out
 permissions cannot be edited because they are either a) already granted to the 
@@ -324,7 +324,7 @@ OR
 +
 Retrieve the staff account first through the patron search, then go to *Other*  > *User Permission Editor*.
 +
-image::permissions/permissions_1.png[Click User Permission Editor in the Patron's Other menu]
+image::describing_your_people/permissions_1.png[Click User Permission Editor in the Patron's Other menu]
 +
 . Place a check in the box next to the desired working location, then scroll to
 the bottom of the display and click *Save*.

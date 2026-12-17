@@ -129,7 +129,7 @@ image::staff_client_column_filters/grid_manage_actions_menu_menu.png[Updated Act
 
 From a grid, staff can choose to *Download Full CSV*, *Print Full Grid*, and *Print Selected Rows*, available from the dropdown arrow or gear icon in the function bar. (If there are no results in the grid, these options will be disabled.)
 
-image::staff_client_column_filters/download_print_options.png[Download and print options]
+image::column_picker/download_print_options.png[Download and print options]
 
 *Download Full CSV* will download all of the records in the grid regardless of whether or not all of the records are currently visible. For example, if you complete a patron search and retrieve 65 patrons but have your _Rows_ number set to 25, you will only see 25 patrons per page.  Clicking *Download Full CSV* will download all 65 patron records to a CSV file. When the CSV file downloads, it will display data for the columns you have visible.
 

@@ -41,7 +41,7 @@ shared templates to see if there is a template that can be modified to give you
  name where the template is stored. Be sure to leave out any special characters
  or punctuation in your search.
 
-See xref:reports:reporter_cloning_shared_templates[Cloning Report Templates] 
+See xref:reports:reporter_cloning_shared_templates.adoc[Cloning Report Templates]
 for more information.
 
 Creating a template can be complex and requires some understanding of the 

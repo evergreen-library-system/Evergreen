@@ -5,7 +5,7 @@
 
 The Bootstrap version of the Kids' Catalog (KPAC) was released in Evergreen 3.16. This version is fully accessible, mobile-friendly, and translatable.
 
-This page overviews the steps to configure the KPAC through the administration interface in the staff client. Please see xref:opac/kids_opac.adoc[Kids’ OPAC] for how to use the Kids' Catalog.
+This page overviews the steps to configure the KPAC through the administration interface in the staff client. Please see xref:opac:kids_opac.adoc[Kids’ OPAC] for how to use the Kids' Catalog.
 
 == Configuration ==
 
@@ -28,7 +28,7 @@ The new topic administration interface is reached by going to *Administration* �
 
 . Click *New KPAC Topic Configuration*.
 +
-image::kpac/kpac_config_new.png[""]
+image::opac:kpac/kpac_config_new.png[""]
 +
 . Fill out the form:
 .. _Name_
@@ -49,7 +49,7 @@ image::kpac/kpac_config_new.png[""]
 .. _Book List_: Fill in the Book List ID field. Create a book list in the OPAC and make it shareable. Click "View in Catalog" and then copy the bookbag ID from the URL.
 . Click *Save*.
 +
-image::kpac/kpac_config_save[Topic Configuration form with Save button]
+image::opac:kpac/kpac_config_save.png[Topic Configuration form with Save button]
 +
 
 
@@ -59,7 +59,7 @@ To edit a topic configuration, double-click the entry to open the form. Or, you 
 
 To delete a topic configuration, open the *Actions* dropdown menu by clicking the *Actions* button, or right-clicking the entry, and clicking *Delete Selected*.
 
-image::kpac/kpac_config_actions[Actions menu with Edit Selected and Delete Selected options]
+image::opac:kpac/kpac_config_actions.png[Actions menu with Edit Selected and Delete Selected options]
 
 
 === Additional Customization ===

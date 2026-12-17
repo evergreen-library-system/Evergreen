@@ -70,7 +70,7 @@ Distribution formulas::
 Due date::
   The due date is the day on or before which an item must be returned to the library in order to avoid being charged an overdue fine. 
 [[E]]ejabberd::
-  ejabberd stands for Erland Jabber Daemon. This is the software that runs <<jabber, jabber>>. ejabberd is used to exchange data between servers.
+  ejabberd stands for Erland Jabber Daemon. This is the software that runs <<J, jabber>>. ejabberd is used to exchange data between servers.
 Electronic data interchange (EDI)::
   Transmission of data between organizations using electronic means. This is used for Acquisitions. 
 Evergreen::
@@ -135,7 +135,7 @@ Item Buckets::
   This is a container of individual items.
 Item Status::
   Item Status allows you to see the status of a item without having to go to the actual Title Record.  Item status is a integral part of Evergreen and how it works.
-[[J]][[jabber]]Jabber:: 
+[[J]]Jabber::
   The communications protocol used for client-server message passing within Evergreen. Now known as <<XMPP, XMPP>>, it was originally named "Jabber."
 Juvenile flag::
   User setting used to specify if a user is a juvenile user for circulation purposes.
@@ -255,7 +255,7 @@ Workstation::
   Acronym for eXtensible Markup Language, a subset of SGML. XML is a set of rules for encoding information in a way that is both human-readable and machine-readable. It is primarily used to define documents but can also be used to define arbitrary data structures. It was originally defined by the World Wide Web Consortium (W3C).
 [[XMPP]]XMPP (Extensible Messaging and Presence Protocol)::
   The open-standard communications protocol (based on XML) used for client-server message passing within Evergreen. It supports the concept of a consistent domain of message types that flow between software applications, possibly on different operating systems and architectures. More information is available at http://xmpp.org.
-  See Also: <<jabber,Jabber>>. 
+  See Also: <<J,Jabber>>.
 xpath::
   The XML Path Language, a query language based on a tree representation of an XML document. It is used to programmatically select nodes from an XML document and to do minor computation involving strings, numbers and Boolean values. It allows you to identify parts of the XML document tree, to navigate around the tree, and to uniquely select nodes. The currently version is "XPath 2.0". It was originally defined by the World Wide Web Consortium (W3C). 
 [[Y]]YAOUS:: 
