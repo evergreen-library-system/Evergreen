@@ -42,7 +42,7 @@ my $tmp_space = './build';
 my $html_output = './output';
 my $antoraui_git = 'git://git.evergreen-ils.org/eg-antora.git';
 my $antoraui_git_branch = 'main';
-my $antora_version = '3.1.7';
+my $antora_version = '3.2.3';
 my $help;
 
 
@@ -65,7 +65,7 @@ sub help
     --tmp-space ../../tmp
     --html-output /var/www/html
     --antora-ui-repo git://git.evergreen-ils.org/eg-antora.git
-    --antora-version 3.1.7
+    --antora-version 3.2.3
 
     You must specify
     --base-url                                    [URL where html output is expected to be available eg: http//examplesite.org/docs]
@@ -73,7 +73,7 @@ sub help
     --html-output                                 [Path for the generated HTML files, defaults to ./output]
     --antora-ui-repo                              [Antora-UI repository for the built UI, defaults to git://git.evergreen-ils.org/eg-antora.git]
     --antora-ui-repo-branch                       [OPTIONAL: Antora-UI repository checkout branch, Defaults to "main"]
-    --antora-version                              [Target version of antora, defaults to 3.1.7]
+    --antora-version                              [Target version of antora, defaults to 3.2.3]
 
 HELP
     exit;

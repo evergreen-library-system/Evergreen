@@ -21,7 +21,8 @@ wget -qO- https://raw.githubusercontent.com/nvm-sh/nvm/v0.35.3/install.sh | bash
 
 Once Node is installed, follow the Antora prereqs
 
-Summarized from https://docs.antora.org/antora/2.3/install/linux-requirements/[Antora pre-reqs]
+Summarized from https://docs.antora.org/antora/3.2/install/linux-requirements/[Antora pre-reqs].
+Antora 3.2 requires Node.js 20 or later.
 
 [source,bash]
 ----
@@ -48,7 +49,7 @@ This tool does the rest of the work. You will be requried to supply these things
 |[Antora-UI repository for the built UI, defaults to git://git.evergreen-ils.org/eg-antora.git]
 
 |antora-version
-|[Version of antora to use for build, defaults to 2.3]
+|[Version of antora to use for build, defaults to 3.2.3]
 
 |===
 
@@ -62,7 +63,7 @@ $ ./generate_docs.pl \
 --tmp-space ../../tmp \
 --html-output /var/www/html/prod \
 --antora-ui-repo git://git.evergreen-ils.org/eg-antora.git \
---antora-version 2.3
+--antora-version 3.2.3
 
 ----
 
@@ -80,14 +81,14 @@ $ cd Evergreen
 ----
 
 First we have to install antora:
-Summarized from 
-https://docs.antora.org/antora/2.1/install/install-antora/
+Summarized from
+https://docs.antora.org/antora/3.2/install/install-antora/
 
 [source,bash]
 ----
 $ cd docs
 # (we want to install into the local directory as opposed to globally)
-$ npm install @antora/cli@2.3 @antora/site-generator-default@2.3 antora-lunr antora-site-generator-lunr
+$ npm install antora@3.2.3 @antora/lunr-extension@^1.0.0-alpha.8
 ----
 
 
@@ -125,7 +126,7 @@ Build:
 [source,bash]
 ----
 $ cd ../Evergreen/docs
-DOCSEARCH_ENABLED=true DOCSEARCH_ENGINE=lunr antora --generator antora-site-generator-lunr site.yml
+$ npx antora site.yml
 ----
 
 If all went well - then you will have the site built in the output folder that was configured in site.yml!
