@@ -7,7 +7,7 @@ The Kids’ Catalog (KPAC) is a public catalog search that was designed for chil
 and teens. Colorful menu items, large buttons, and simple navigation make this 
 an appealing search interface for kids.
 
-For steps on configuring the KPAC, see xref:admin_initial_setup:KidsOPAC[Kids’ OPAC Configuration].
+For steps on configuring the KPAC, see xref:admin_initial_setup:KidsOPAC.adoc[Kids’ OPAC Configuration].
 
 == Access the Kids’ Catalog ==
 
@@ -46,7 +46,7 @@ image::kpac/kpac_topics.png[Examples of subtopics with icons]
 
 In the screenshot below, the _Counting_ topic was chosen. When viewing the results, you can see the default search terms input to produce results on the topic.
 
-image::kpac/Kpac_topics_results.png[""]
+image::kpac/kpac_topics_results.png[""]
 
 An icon search can link to an external web link or to a canned search. For example, 
 the icon for _Musical Instruments_, could link to the results of a catalog search on 

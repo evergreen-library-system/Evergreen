@@ -679,22 +679,7 @@ format or the book format is the acceptable format to fill the hold. If
 no format is selected, then any of the available formats may be used to
 fill the hold. The same applies to selecting multiple languages.
 
-image::hold_management/advanced_hold.jpg[Place Hold screen with Advanced Options]
-
-
-== Advanced Hold Options ==
-
-Clicking the *Advanced Hold Options* link will take you into the
-metarecord level hold feature, where you can select multiple formats
-and/or languages, if available.
-
-Selecting multiple formats will not place all of these formats on hold.
-For example, selecting CD Audiobook and Book implies that either the CD
-format or the book format is the acceptable format to fill the hold. If
-no format is selected, then any of the available formats may be used to
-fill the hold. The same applies to selecting multiple languages.
-
-image::hold_management/advanced_hold.jpg[Place Hold screen with Advanced Options]
+image::circulation:hold_management/advanced_hold.jpg[Place Hold screen with Advanced Options]
 
 
 === Printing and Emailing Records ===

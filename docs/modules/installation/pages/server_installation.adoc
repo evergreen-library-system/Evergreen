@@ -78,8 +78,7 @@ before you can successfully configure, compile, and install Evergreen.
 make -f Open-ILS/src/extras/Makefile.install <osname>
 ------------------------------------------------------------------------------
 +
-[[optional_developer_additions]]
-3. OPTIONAL: Developer additions
+3. [[optional_developer_additions]]OPTIONAL: Developer additions
 +
 To perform certain developer tasks from a Git source code checkout, 
 additional packages are required.  As the *root* Linux account:

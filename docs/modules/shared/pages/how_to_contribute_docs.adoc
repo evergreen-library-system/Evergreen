@@ -274,7 +274,7 @@ Once your pull request has been submitted, you can view it under the main Evergr
 
 image::how_to_contribute_docs/open_pull_requests.png[View of comparing changes screen with edits highlighted]
 
-If the change is related to a bug in Launchpad, copy the URL of the pull request and paste it as a comment in the bug report. See xref:shared/how_to_contribute_docs.adoc#_follow_up_on_launchpad[Follow up on Launchpad] for additional information.
+If the change is related to a bug in Launchpad, copy the URL of the pull request and paste it as a comment in the bug report. See xref:#_follow_up_on_launchpad[Follow up on Launchpad] for additional information.
 
 ==== Including Additional Changes in Same Pull Request ==== 
 
